@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Gmail Unsubscriber</title>
+  <style>
+    body {
+      background-color: #292929;
+      width: 200px;
+      padding: 10px;
+    }
+    button {
+      background-color: #444;
+      color: white;
+      border: 1px solid #666;
+      width: 100%;
+      padding: 10px;
+      font-size: 16px;
+      border-radius: 25px; /* For very rounded corners */
+      cursor: pointer;
+      transition: background-color 0.3s;
+    }
+    button:hover {
+      background-color: red;
+      border-color: darkred;
+    }
+  </style>
+</head>
+<body>
+  <button id="unsubscribeAll">Unsubscribe All</button>
+  <button id="stopUnsubscribe">Stop</button>
+  <script src="popup.js"></script>
+</body>
+</html>

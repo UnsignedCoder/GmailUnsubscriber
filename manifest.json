@@ -1,0 +1,19 @@
+{
+  "manifest_version": 3,
+  "name": "Gmail Unsubscriber",
+  "version": "1.0",
+  "description": "Automates unsubscribing from mailing lists in Gmail.",
+  "permissions": [
+    "scripting",
+    "storage"
+  ],
+  "host_permissions": [
+    "https://mail.google.com/*"
+  ],
+  "action": {
+    "default_popup": "popup.html"
+  },
+  "background": {
+    "service_worker": "background.js"
+  }
+}
